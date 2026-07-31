@@ -1,0 +1,122 @@
+*{
+    padding:0;
+    margin:0;
+    font-family:sans-serif;
+}
+
+/*styling Navbar*/
+nav{
+    background:darkviolet;
+    background:linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:18px 60px;
+    box-shadow: o 6px 15px rgba(0, 0, 0, 2);
+}
+
+
+.logo{
+    font-size:15px;
+    font-weight:bold;
+    color:beige;
+    letter-spacing: 1px;
+    text-shadow:2px 2px 5px rgba(0, 0, 0, 3);
+}
+
+ul {
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+ul a{
+    text-decoration:none;
+    color:antiquewhite;
+    font-size:17px;
+    font-weight:bold;
+    padding: 12px 20px;
+    border-radius:50px;
+    tranition:3s;
+}
+
+ul a:hover{
+    background:white;
+    color:#170108;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 3);
+}
+
+ul a:active{
+    transform:scale(.95);
+}
+
+/* Navbar MediaQuery*/
+@media (max-width:768px){
+
+    nav{
+        display:flex;
+        flex-directio:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    ul{
+        flex-direction:column;
+        width:100%;
+        text-align:center;
+    }
+
+    ul a{
+        display:block;
+    }
+
+
+}
+
+
+
+/*Home section Styling*/
+.hero{
+    padding-top:50px;
+    display:flex;
+    justify-content:space-around
+    margin:100px;
+}
+
+.content{
+    padding-top:100px;
+    text-align:center;
+}
+
+.content h2{
+    font-size:40px;
+    font-weight:bold;
+    color:bisque;
+    padding-bottom:40px;
+}
+
+.content p{
+    font-weight:40px;
+    inter-spacing:1px;
+    padding-bottom:40px;
+}
+
+
+.img img{
+    width:100%;
+}
+
+.img img{
+    max-width:500px;
+    animation:float 3s ease in-out infinite;
+    border-radius:20px;
+}
+
+.btn button{
+    background:bisque;
+    padding: 14px 25px;
+    border-style:none;
+    font-weight:bold;
+    color:azure;
+
+}
